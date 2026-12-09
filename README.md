@@ -61,9 +61,7 @@ EGSA-YOLO/
 ├── datasets/                    # put the converted VisDrone here (see Data)
 ├── logs/                        # training / evaluation logs of the released checkpoints
 ├── weights/                     # released checkpoints (see Checkpoints)
-├── assets/                      # figures
-├── requirements.txt  LICENSE  CITATION.cff
-```
+├── requirements.txt
 
 ## ⚙️ Installation
 
