@@ -112,7 +112,7 @@ python tests/smoke_test.py
 ```python
 from ultralytics import YOLO
 
-model = YOLO("weights/egsa-yolo11s_second-best.pt")
+model = YOLO("weights/egsa-yolo11s-best.pt")
 model.predict("image.jpg", imgsz=640, conf=0.25, save=True)
 ```
 
