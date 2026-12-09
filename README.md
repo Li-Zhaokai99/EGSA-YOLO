@@ -129,7 +129,7 @@ This writes `datasets/VisDrone/` and updates `data/visdrone.yaml` (6471 train / 
 
 | Config | Model | Params (M) | GFLOPs | Box loss |
 |---|---|---|---|---|
-| `configs/egsa-yolo11s-full.yaml` | EGSA-YOLO | 7.62 | 35.1 | NWD + CIoU (`--nwd-lambda 1.2`, `C` = mean GT box size) |
+| `configs/egsa-yolo11s-full.yaml` | EGSA-YOLO | 7.62 | 28.4 | NWD + CIoU (`--nwd-lambda 1.2`, `C` = mean GT box size) |
 | `configs/egsa-yolo11s-baseline.yaml` | YOLO11s (same recipe) | 9.43 | 21.3 | CIoU |
 
 Params and GFLOPs are counted by `flops.py` (2 × multiply-accumulates at 640×640).
@@ -166,8 +166,8 @@ python tools/model_summary.py
 
 | Model | Val P / R (%) | Val mAP@50 / mAP@50:95 (%) | Test-dev mAP@50 / mAP@50:95 (%) |
 |---|---|---|---|
-| YOLO11s baseline | 47.4 / 37.5 | 35.5 / 20.6 | 30.0 / 16.7 |
-| EGSA-YOLO (second-best) | 51.6 / 41.0 | 40.4 / 23.9 | 33.8 / 19.3 |
+| YOLO11s baseline | 47.4 / 37.0 | 35.3 / 20.5 | 32.8 / 18.2 |
+| EGSA-YOLO (second-best) | 57.4 / 47.8 | 45.2/ 28.9 | 42.5 / 25.4 |
 
 Five-seed means and standard deviations: `logs/ablation_summary.csv`, `logs/eval_summary.csv`. These are the numbers obtained with the code and checkpoints in this repository.
 
