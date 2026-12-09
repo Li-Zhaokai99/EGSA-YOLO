@@ -1,0 +1,13 @@
+# Tested with Python 3.11-3.13. Install a CUDA build of PyTorch first (https://pytorch.org/get-started/locally/), then:
+torch>=2.2
+torchvision>=0.17
+numpy
+opencv-python
+pillow
+pyyaml
+scipy
+matplotlib
+psutil
+polars
+ultralytics-thop      # GFLOPs counting
+pycocotools           # tools/eval_by_size.py
