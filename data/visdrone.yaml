@@ -1,0 +1,17 @@
+# VisDrone2019-DET in YOLO format. tools/prepare_visdrone.py rewrites this file with the absolute path of your copy.
+# Expected layout:  <path>/images/{train,val,test}  and  <path>/labels/{train,val,test}
+path: datasets/VisDrone   # <- edit to the absolute path if training is started from another folder
+train: images/train       # 6471 images
+val: images/val           # 548 images
+test: images/test         # 1610 images (test-dev)
+names:
+  0: pedestrian
+  1: people
+  2: bicycle
+  3: car
+  4: van
+  5: truck
+  6: tricycle
+  7: awning-tricycle
+  8: bus
+  9: motor
